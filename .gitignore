@@ -1,0 +1,6 @@
+*.png
+*.pdf
+*.zip
+
+output_images/
+Release-25.12.0-0/
